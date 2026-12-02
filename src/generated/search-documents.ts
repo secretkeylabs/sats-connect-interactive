@@ -428,7 +428,7 @@ export const searchDocuments: SearchDocument[] = [
       "Response"
     ],
     "excerpt": "Use the stx_deployContract method to deploy a Clarity smart contract to the Stacks blockchain. The wallet will prompt the user to sign and broadcast the deployment transaction....",
-    "body": "stx_deployContract Use the stx_deployContract method to deploy a Clarity smart contract to the Stacks blockchain. The wallet will prompt the user to sign and broadcast the deployment transaction. Parameters Try it Response"
+    "body": "stx_deployContract Use the stx_deployContract method to deploy a Clarity smart contract to the Stacks blockchain. The wallet will prompt the user to sign and broadcast the deployment transaction. Contract deploys are unversioned. The wallet deploys with the latest Clarity version for the active network epoch, so the contract executes with the newest available Clarity version. clarityVersion is deprecated and ignored; requests that still include it are accepted for backward compatibility. Parameters Try it Response"
   },
   {
     "id": "stacks/GetAccounts",

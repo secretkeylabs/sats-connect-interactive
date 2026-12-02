@@ -5,6 +5,13 @@ import { StxDeployContractExample } from "../examples/StxDeployContractExample";
 
 Use the <code>stx_deployContract</code> method to deploy a Clarity smart contract to the Stacks blockchain. The wallet will prompt the user to sign and broadcast the deployment transaction.
 
+<Callout type="info">
+  Contract deploys are unversioned. The wallet deploys with the latest Clarity
+  version for the active network epoch, so the contract executes with the newest
+  available Clarity version. `clarityVersion` is deprecated and ignored;
+  requests that still include it are accepted for backward compatibility.
+</Callout>
+
 ## Parameters
 
 <ParamTable
@@ -20,12 +27,6 @@ Use the <code>stx_deployContract</code> method to deploy a Clarity smart contrac
       type: "string",
       required: true,
       description: "The Clarity source code of the contract.",
-    },
-    {
-      name: "clarityVersion",
-      type: "number",
-      required: false,
-      description: "The version of Clarity to use.",
     },
   ]}
 />
